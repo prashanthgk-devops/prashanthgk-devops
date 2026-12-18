@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hi, I'm Prashanth G K 👋
 
-<!--
-**prashanthgk-devops/prashanthgk-devops** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**DevOps & Cloud Engineer (Bengaluru, India)** — focused on Linux administration, AWS & Azure cloud infrastructure, Kubernetes, Terraform, CI/CD automation, and FinOps.
 
-Here are some ideas to get you started:
+### Core Tech Stack
+[https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black]
+[https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white]
+[https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white]
+[https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white]
+[https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white]
+[https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white]
+[https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white]
+[https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white]
+[https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white]
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Featured Production-Style Projects
+
+| Project | Focus | Stack | Status |
+| :--- | :--- | :--- | :--- |
+| [**sentinel-linux**](https://github.com/prashanthgk-devops/sentinel-linux) | Automated Linux hardening, health/log anomaly CLI & EC2 bootstrapper | Bash, Linux, AWS CLI, Ansible | Building |
+| **shieldship-devsecops** | Hardened multi-stage Distroless CI/CD pipeline with Trivy CVE gates & SBOM | Docker, GitHub Actions, Trivy, AWS ECR/ECS | Planned |
+| **cloudjanitor-finops** | Event-driven AWS cost-optimization & idle resource audit bot | Python, Boto3, Lambda, EventBridge, SNS | Planned |
+| **kubepulse-gitops** | Self-healing Kubernetes platform with Argo CD, HPA, Prometheus & chaos drills | Kubernetes (AKS/EKS), Argo CD, Grafana | Planned |
+| **infraforge-3tier-aiops** | Multi-env Terraform IaC (VPC/ALB/state locking) + AI log-triage assistant | Terraform, AWS/Azure, Vault, Python | Planned |
+
+### Connect
+- Email: `prashanthgk2004@gmail.com`
