@@ -25,6 +25,8 @@
 | **cloudjanitor-finops** | Event-driven AWS cost-optimization & idle resource audit bot | Python, Boto3, Lambda, EventBridge, SNS | Planned |
 | **kubepulse-gitops** | Self-healing Kubernetes platform with Argo CD, HPA, Prometheus & chaos drills | Kubernetes (AKS/EKS), Argo CD, Grafana | Planned |
 | **infraforge-3tier-aiops** | Multi-env Terraform IaC (VPC/ALB/state locking) + AI log-triage assistant | Terraform, AWS/Azure, Vault, Python | Planned |
+| **abb-azure-telemetry-platform** | Industrial motor telemetry & observability platform on Azure AKS with Terraform IaC, Trivy CI/CD & Prometheus/Grafana alerts | Azure AKS, Terraform, Docker, GitHub Actions, Trivy, Helm, Prometheus, Grafana | Capstone (Post-Course) |
+
 
 ### Connect
 - Email: `prashanthgk2004@gmail.com`
