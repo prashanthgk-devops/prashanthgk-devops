@@ -21,9 +21,9 @@
 | Project | Focus | Stack | Status |
 | :--- | :--- | :--- | :--- |
 | [**sentinel-linux**](https://github.com/prashanthgk-devops/sentinel-linux) | Automated Linux hardening, health/log anomaly CLI & EC2 bootstrapper | Bash, Linux, AWS CLI, Ansible | Building |
-| **shieldship-devsecops** | Hardened multi-stage Distroless CI/CD pipeline with Trivy CVE gates & SBOM | Docker, GitHub Actions, Trivy, AWS ECR/ECS | Planned |
-| **cloudjanitor-finops** | Event-driven AWS cost-optimization & idle resource audit bot | Python, Boto3, Lambda, EventBridge, SNS | Planned |
-| **kubepulse-gitops** | Self-healing Kubernetes platform with Argo CD, HPA, Prometheus & chaos drills | Kubernetes (AKS/EKS), Argo CD, Grafana | Planned |
+| [**shieldship-devsecops**](https://github.com/prashanthgk-devops/shieldship-devsecops) | Hardened multi-stage non-root CI/CD pipeline with Trivy CVE gates & Docker Compose | Docker, GitHub Actions, Trivy, AWS ECR/ECS | Building |
+| [**cloudjanitor-finops**](https://github.com/prashanthgk-devops/cloudjanitor-finops) | Event-driven AWS cost-optimization & idle resource audit bot | AWS IAM/EC2, Bash, Python, Boto3, Lambda, SNS | Building |
+| [**kubepulse-gitops**](https://github.com/prashanthgk-devops/kubepulse-gitops) | Self-healing Kubernetes platform with Argo CD, HPA, Prometheus & chaos drills | Kubernetes (Minikube/AKS/EKS), Argo CD, Grafana | Building |
 | **infraforge-3tier-aiops** | Multi-env Terraform IaC (VPC/ALB/state locking) + AI log-triage assistant | Terraform, AWS/Azure, Vault, Python | Planned |
 | **abb-azure-telemetry-platform** | Industrial motor telemetry & observability platform on Azure AKS with Terraform IaC, Trivy CI/CD & Prometheus/Grafana alerts | Azure AKS, Terraform, Docker, GitHub Actions, Trivy, Helm, Prometheus, Grafana | Capstone (Post-Course) |
 
