@@ -16,11 +16,11 @@
 </p>
 
 
-### Featured Production-Style Projects
+### Featured Production-Style Projects 
 
 | Project | Focus | Stack | Status |
 | :--- | :--- | :--- | :--- |
-| [**sentinel-linux**](https://github.com/prashanthgk-devops/sentinel-linux) | Automated Linux hardening, health/log anomaly CLI & EC2 bootstrapper | Bash, Linux, AWS CLI, Ansible | Completed |
+| [**sentinel-linux**](https://github.com/prashanthgk-devops/sentinel-linux) | Automated Linux hardening, health/log anomaly CLI & EC2 bootstrapper | Bash, Linux, AWS CLI, Ansible | Completed (v1.0) |
 | [**shieldship-devsecops**](https://github.com/prashanthgk-devops/shieldship-devsecops) | Hardened multi-stage non-root CI/CD pipeline with Trivy CVE gates & Docker Compose | Docker, GitHub Actions, Trivy, AWS ECR/ECS | Building |
 | [**cloudjanitor-finops**](https://github.com/prashanthgk-devops/cloudjanitor-finops) | Event-driven AWS cost-optimization & idle resource audit bot | AWS IAM/EC2, Bash, Python, Boto3, Lambda, SNS | Building |
 | [**kubepulse-gitops**](https://github.com/prashanthgk-devops/kubepulse-gitops) | Self-healing Kubernetes platform with Argo CD, HPA, Prometheus & chaos drills | Kubernetes (Minikube/AKS/EKS), Argo CD, Grafana | Building |
